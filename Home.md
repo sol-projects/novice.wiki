@@ -1,3 +1,3 @@
 [Running in Docker](Docker)
 
-[Setting up API server with npm](<API setup>)
+[Setting up the API server with npm](<API setup>)
