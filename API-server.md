@@ -12,6 +12,6 @@
 
 then navigate to localhost:8000
 
-### For more information about the setup and available commands:
+### More information about the setup and available commands:
 * npm run
 * npm help
