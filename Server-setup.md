@@ -7,12 +7,8 @@
   * DB_PASSWORD=<REMOTE_DB_PASSWORD>
   * DB_NAME=<REMOTE_DB_NAME>
 
-### Building typescript code
-* npm run build
-
 ### Running the server
-* npx nodemon index.ts (rebuilds and runs the server)
-* npm run start (runs the server)
+* npx nodemon index.ts
 
 then navigate to localhost:8000
 
