@@ -1,6 +1,6 @@
 # Server setup
 
-* cd  server
+* cd server
 * cat > .env
   * PORT=<PORT_NUMBER>
   * DB_USERNAME=<REMOTE_DB_USERNAME>
