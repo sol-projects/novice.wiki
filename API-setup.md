@@ -10,7 +10,7 @@
 ### Running the server
 * npx nodemon index.ts
 
-then navigate to localhost:8000
+then navigate to localhost:<PORT_NUMBER>
 
 ### More information about the setup and available commands:
 * npm run
