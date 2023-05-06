@@ -17,6 +17,18 @@ A user is authorized with the admin role if the database contains a document wit
 {
   "role":"admin",
   "public_key":"<LOGIN_PUBLIC_KEY>",
-  "uuid":"LOGIN_UUID"
+  "uuid":"<LOGIN_UUID>"
 }
+```
+
+# CURL example
+```
+curl -X POST \
+  http://localhost:8000/news/store \
+  -H 'Authorization: Bearer <TOKEN>' \
+  -H 'Content-Type: application/json' \
+  -d '{
+    "n": <NUMBER_NEWS_TO_SAVE>,
+    "uuid": "<LOGIN_UUID>"
+  }'
 ```
