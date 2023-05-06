@@ -8,3 +8,15 @@ The payload should be:
   "role": "admin"
 }
 ```
+## Local generation
+the /news/login endpoint generates a token which is valid for 1 hour. If you are using this method, the .env file must have the fields LOGIN_PRIVATE_KEY and LOGIN_UUID defined. 
+
+# Authorization
+A user is authorized with the admin role if the database contains a document with this information:
+```
+{
+  "role":"admin",
+  "public_key":"<LOGIN_PUBLIC_KEY>",
+  "uuid":"LOGIN_UUID"
+}
+```
