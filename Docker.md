@@ -11,5 +11,5 @@
 then navigate to localhost:<PORT_NUMBER> if running locally
 
 # Building for Docker Hub
-* docker build -t <USERNAME>/<REPOSITORY>:image_name .
-* docker push <USERNAME>/<REPOSITORY>:image
+* `docker build -t <USERNAME>/<REPOSITORY>:image_name .`
+* `docker push <USERNAME>/<REPOSITORY>:image`
