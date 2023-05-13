@@ -9,3 +9,7 @@
  * docker run -p <PORT_NUMBER>:<PORT_NUMBER> -e PORT=<PORT_NUMBER> -e DB_USERNAME=<DB_USERNAME> -e DB_PASSWORD=<DB_PASSWORD> image_name
 
 then navigate to localhost:<PORT_NUMBER> if running locally
+
+# Building for Docker Hub
+* docker build -t <USERNAME>/<REPOSITORY>:image_name .
+* docker push <USERNAME>/<REPOSITORY>:image
