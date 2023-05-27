@@ -24,7 +24,7 @@ A user is authorized with the admin role if the database contains a document wit
 # CURL example
 ```
 curl -X POST \
-  http://localhost:<PORT>/news \
+  http://localhost:<PORT>/news/store \
   -H 'Authorization: Bearer <TOKEN>' \
   -H 'Content-Type: application/json' \
   -d '{
