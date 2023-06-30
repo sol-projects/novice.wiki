@@ -48,7 +48,8 @@ if res == 5 {
        res = 7
    }
 }
-println("Rezultat je: ${res}")```
+println("Rezultat je: ${res}")
+```
 
 
 ## Funkcije
