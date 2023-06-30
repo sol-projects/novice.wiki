@@ -1,4 +1,4 @@
-# Server setup
+# Nastavitev strežnika
 
 * cd server
 * cat > .env
@@ -9,13 +9,13 @@
   * GEOKEO_API_KEY=<GEOKEO_API_KEY>
   * LOGIN_UUID=<UUID>
   * LOGIN_PRIVATE_KEY="<RSA_PRIVATE_KEY>"
-    * this is not always necessary, for more information read [JWT Authorization](<JWT Authorization>)
+    * to ni vedno potrebno, za več informacij preberi [JWT Avtorizacija](<JWT Avtorizacija>)
 
-### Running the server
+### Zagon strežnika
 * npx nodemon index.ts
 
-then navigate to localhost:<PORT_NUMBER>
+strežnik se odpre na localhost:<PORT_NUMBER>
 
-### More information about the setup and available commands:
+### Za več informacij:
 * npm run
 * npm help
