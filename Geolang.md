@@ -70,3 +70,18 @@ for m in arr {
  
 println("${sum}")
 ```
+## Primer uporabe na spletni strani
+
+Navigiraj na spletno stran, klikni zemljevid in na desni strani podaj kodo spodaj. Generiralo bo kroge okoli vsake novice.
+
+```
+let articles = fetch
+let loc: [f32] = [0.0, 0.0]
+for article in articles {
+   loc = article.location
+   println("created a circle around ${loc}")
+   group {
+       circle "novica" loc 0.05
+   }
+}
+```
