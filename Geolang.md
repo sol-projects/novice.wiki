@@ -24,7 +24,6 @@ println("${int} ${int2} ${float} ${float2} ${str} ${str2} ${arr} ${arr2}")
 
 izpis: ```10 0 0.0 5.5  asd 1, 234```
 
-
 ## Pogojni stavki
 
 Pogojni stavki so tudi izrazi, sicer pa delujejo enako kot v večini programskih jezikov. Rezervirane besede so if, elif, else.
@@ -50,7 +49,6 @@ if res == 5 {
 }
 println("Rezultat je: ${res}")
 ```
-
 
 ## Funkcije
 
